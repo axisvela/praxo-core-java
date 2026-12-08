@@ -144,6 +144,8 @@ cd language/java
 mvn -q -DskipTests test-compile
 mvn -q -DskipTests package
 java -cp target/classes com.axisvela.praxo.conformance.ApiSnapshot --check
+java -cp target/classes com.axisvela.praxo.conformance.ApiSignatures --check
+java -cp target/classes:target/test-classes com.axisvela.praxo.conformance.ApiSignaturesSelfTest
 java -cp target/classes com.axisvela.praxo.conformance.Run
 java --add-modules jdk.httpserver -cp target/classes:target/test-classes com.axisvela.praxo.adapters.OpenAICompatibleSelfTest
 java -cp target/classes:target/test-classes com.axisvela.praxo.adapters.HarmovelaSinkSelfTest
