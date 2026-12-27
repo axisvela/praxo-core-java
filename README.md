@@ -11,7 +11,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Install | `Maven: com.axisvela:praxo-core` |
 | Current version | `0.27.0` |
 | Registry publication | published |
-| Publication status | published 0.20.0; source tag java/v0.27.0; portable configuration |
+| Publication status | published 0.20.0; source tag java/v0.27.0; portable configuration; Maven Central 0.27.0 deferred |
 | Canonical source tag | [`java/v0.27.0`](https://github.com/axisvela/praxo-core/tree/java/v0.27.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.4.0` |
