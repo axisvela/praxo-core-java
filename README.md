@@ -71,6 +71,39 @@ See the [full Java README](language/java/README.md) for complete installation, b
 | Subagent delegation | native | `agent.delegation.SubagentManager` |
 | Retriever | native | `retriever.Document` and `Retriever` |
 
+## Gradle and release JAR
+
+Use the Maven Central version with Gradle (Kotlin DSL):
+
+```kotlin
+implementation("com.axisvela:praxo-core:0.20.0")
+```
+
+Groovy DSL:
+
+```groovy
+implementation 'com.axisvela:praxo-core:0.20.0'
+```
+
+`java/v0.27.0` is not on Maven Central yet. The [java/v0.27.0 GitHub Release](https://github.com/axisvela/praxo-core/releases/tag/java/v0.27.0) includes `praxo-core-0.27.0.jar`, sources and Javadoc JARs, `pom.xml`, and `SHA256.json`. Download `praxo-core-0.27.0.jar` and use:
+
+```kotlin
+implementation(files("libs/praxo-core-0.27.0.jar"))
+```
+
+Or use a flat repository:
+
+```kotlin
+repositories {
+    flatDir { dirs("libs") }
+}
+dependencies {
+    implementation("com.axisvela:praxo-core:0.27.0")
+}
+```
+
+Verify the JAR against `SHA256.json`. Maven Central `0.20.0` remains the published registry version.
+
 ## Examples
 
 Runnable examples live under [`language/java/examples`](language/java/examples).
