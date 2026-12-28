@@ -9,10 +9,10 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `com.axisvela:praxo-core` |
 | Registry | [Maven Central](https://repo1.maven.org/maven2/com/axisvela/praxo-core/) |
 | Install | `Maven: com.axisvela:praxo-core` |
-| Current version | `0.27.0` |
+| Current version | `0.28.0` |
 | Registry publication | published |
-| Publication status | published 0.20.0; source tag java/v0.27.0; portable configuration; Maven Central 0.27.0 deferred |
-| Canonical source tag | [`java/v0.27.0`](https://github.com/axisvela/praxo-core/tree/java/v0.27.0) |
+| Publication status | published 0.20.0; source tag java/v0.28.0; portable configuration; Maven Central 0.27.0 deferred |
+| Canonical source tag | [`java/v0.28.0`](https://github.com/axisvela/praxo-core/tree/java/v0.28.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.4.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/java/ |
@@ -85,10 +85,10 @@ Groovy DSL:
 implementation 'com.axisvela:praxo-core:0.20.0'
 ```
 
-`java/v0.27.0` is not on Maven Central yet. The [java/v0.27.0 GitHub Release](https://github.com/axisvela/praxo-core/releases/tag/java/v0.27.0) includes `praxo-core-0.27.0.jar`, sources and Javadoc JARs, `pom.xml`, and `SHA256.json`. Download `praxo-core-0.27.0.jar` and use:
+`java/v0.28.0` is not on Maven Central yet. The [java/v0.28.0 GitHub Release](https://github.com/axisvela/praxo-core/releases/tag/java/v0.28.0) includes `praxo-core-0.28.0.jar`, sources and Javadoc JARs, `pom.xml`, and `SHA256.json`. Download `praxo-core-0.28.0.jar` and use:
 
 ```kotlin
-implementation(files("libs/praxo-core-0.27.0.jar"))
+implementation(files("libs/praxo-core-0.28.0.jar"))
 ```
 
 Or use a flat repository:
@@ -98,7 +98,7 @@ repositories {
     flatDir { dirs("libs") }
 }
 dependencies {
-    implementation("com.axisvela:praxo-core:0.27.0")
+    implementation("com.axisvela:praxo-core:0.28.0")
 }
 ```
 
