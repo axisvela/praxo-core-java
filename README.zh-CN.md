@@ -11,12 +11,12 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `com.axisvela:praxo-core` |
 | 注册表 | [Maven Central](https://repo1.maven.org/maven2/com/axisvela/praxo-core/) |
 | 安装 | `Maven: com.axisvela:praxo-core` |
-| 当前源码版本 | `0.28.0` |
+| 当前源码版本 | `0.29.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.20.0 on Maven Central; source tag java/v0.28.0 and 0.28.0 JAR built; Maven Central publication excluded |
-| 规范源码标签 | [`java/v0.28.0`](https://github.com/axisvela/praxo-core/tree/java/v0.28.0) |
+| 发布状态 | published 0.20.0 on Maven Central; source tag java/v0.29.0 and 0.28.0 JAR built; Maven Central publication excluded |
+| 规范源码标签 | `java/v0.29.0`（暂存，尚未创建） |
 | 层级 | Core |
-| 契约 | `SPEC_VERSION` `0.4.0` |
+| 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/java/) / [English](https://axisvela.github.io/praxo-core/languages/java/) |
 | 许可证 | MIT |
 
@@ -40,7 +40,7 @@ Maven: com.axisvela:praxo-core
 | MCP client | native | `adapters.McpClient`; stdio, plus `McpStreamableHttpTransport` for Streamable HTTP 2025-03-26; loopback self-test covers handshake/list/call/DELETE, SSE, redirect refusal, response budget, pagination limit, header/body timeouts and cleanup |
 | Harmovela sink | native | `adapters.HarmovelaSink` |
 | OpenTelemetry sink | native (transport seam) | `adapters.OtelSink` and `OtelMetrics`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native | `agent.delegation.SubagentManager` |
+| Subagent delegation | native (governed) | `portableconfig.Contract04Node`, `portableconfig.Contract04Manager`; shared `agent.delegation` DTOs; legacy `SubagentManager` removed |
 | Retriever | native | `retriever.Document` and `Retriever` |
 
 ## 示例与教程
