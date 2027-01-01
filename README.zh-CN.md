@@ -13,8 +13,8 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 安装 | `Maven: com.axisvela:praxo-core` |
 | 当前源码版本 | `0.29.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.20.0 on Maven Central; source tag java/v0.29.0 and 0.28.0 JAR built; Maven Central publication excluded |
-| 规范源码标签 | `java/v0.29.0`（暂存，尚未创建） |
+| 发布状态 | published 0.29.0 on Maven Central; source tag java/v0.29.0 pushed and JAR Release built; Maven Central publication verified 2027-01-01 |
+| 规范源码标签 | [`java/v0.29.0`](https://github.com/axisvela/praxo-core/tree/java/v0.29.0) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/java/) / [English](https://axisvela.github.io/praxo-core/languages/java/) |

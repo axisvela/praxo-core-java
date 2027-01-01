@@ -11,8 +11,8 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Install | `Maven: com.axisvela:praxo-core` |
 | Current version | `0.29.0` |
 | Registry publication | published |
-| Publication status | published 0.20.0 on Maven Central; source tag java/v0.29.0 and 0.28.0 JAR built; Maven Central publication excluded |
-| Canonical source tag | `java/v0.29.0` (staged, not created) |
+| Publication status | published 0.29.0 on Maven Central; source tag java/v0.29.0 pushed and JAR Release built; Maven Central publication verified 2027-01-01 |
+| Canonical source tag | [`java/v0.29.0`](https://github.com/axisvela/praxo-core/tree/java/v0.29.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/java/ |
@@ -76,19 +76,19 @@ See the [full Java README](language/java/README.md) for complete installation, b
 Use the Maven Central version with Gradle (Kotlin DSL):
 
 ```kotlin
-implementation("com.axisvela:praxo-core:0.20.0")
+implementation("com.axisvela:praxo-core:0.29.0")
 ```
 
 Groovy DSL:
 
 ```groovy
-implementation 'com.axisvela:praxo-core:0.20.0'
+implementation 'com.axisvela:praxo-core:0.29.0'
 ```
 
-`java/v0.28.0` is not on Maven Central yet. The [java/v0.28.0 GitHub Release](https://github.com/axisvela/praxo-core/releases/tag/java/v0.28.0) includes `praxo-core-0.28.0.jar`, sources and Javadoc JARs, `pom.xml`, and `SHA256.json`. Download `praxo-core-0.28.0.jar` and use:
+`java/v0.29.0` is published on Maven Central. The [java/v0.29.0 GitHub Release](https://github.com/axisvela/praxo-core/releases/tag/java/v0.29.0) includes `praxo-core-0.29.0.jar`, sources and Javadoc JARs, `pom.xml`, and `SHA256.json`. Download `praxo-core-0.29.0.jar` and use:
 
 ```kotlin
-implementation(files("libs/praxo-core-0.28.0.jar"))
+implementation(files("libs/praxo-core-0.29.0.jar"))
 ```
 
 Or use a flat repository:
@@ -98,11 +98,11 @@ repositories {
     flatDir { dirs("libs") }
 }
 dependencies {
-    implementation("com.axisvela:praxo-core:0.28.0")
+    implementation("com.axisvela:praxo-core:0.29.0")
 }
 ```
 
-Verify the JAR against `SHA256.json`. Maven Central `0.20.0` remains the published registry version.
+Verify the JAR against `SHA256.json`. Maven Central `0.29.0` remains the published registry version.
 
 ## Examples
 
@@ -112,7 +112,7 @@ Runnable examples live under [`language/java/examples`](language/java/examples).
 | --- | --- |
 | [advanced-delegation](language/java/examples/advanced-delegation) | This example shows an application-level parent/child agent pattern. The parent agent may call a `delegate` tool but not the child's `record` tool. The delegate tool runs a child agent with its own tool scope, policy, and fixture model. |
 | [checkpoint](language/java/examples/checkpoint) | This example uses published Maven `com.axisvela:praxo-core:0.7.0` to keep checkpoint storage application-owned while using the SDK allowlist for payload encoding. |
-| [consumer](language/java/examples/consumer) | This starter installs the published `com.axisvela:praxo-core:0.20.0` artifact from Maven Central in a separate application. It does not compile or import the repository's Java source. Java 21 or newer and Maven 3.9 or newer are required. PRAXO-CORE has no runtime dependencies. |
+| [consumer](language/java/examples/consumer) | This starter installs the published `com.axisvela:praxo-core:0.29.0` artifact from Maven Central in a separate application. It does not compile or import the repository's Java source. Java 21 or newer and Maven 3.9 or newer are required. PRAXO-CORE has no runtime dependencies. |
 | [event-sink](language/java/examples/event-sink) | This example uses published Maven `com.axisvela:praxo-core:0.7.0` to observe agent lifecycle and tool events without coupling the agent to a logging or telemetry backend. |
 | [hitl](language/java/examples/hitl) | This example uses published Maven Central `com.axisvela:praxo-core:0.9.0` to approve one write, then edit it to a target that the policy rejects. |
 | [identity-policy](language/java/examples/identity-policy) | This example uses published Maven `com.axisvela:praxo-core:0.7.0` to bind a trusted principal to Core policy authorization. The application owns authentication and principal storage; Core only calls the policy hook. |
