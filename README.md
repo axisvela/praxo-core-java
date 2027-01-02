@@ -85,24 +85,23 @@ Groovy DSL:
 implementation 'com.axisvela:praxo-core:0.29.0'
 ```
 
-`java/v0.29.0` is published on Maven Central. The [java/v0.29.0 GitHub Release](https://github.com/axisvela/praxo-core/releases/tag/java/v0.29.0) includes `praxo-core-0.29.0.jar`, sources and Javadoc JARs, `pom.xml`, and `SHA256.json`. Download `praxo-core-0.29.0.jar` and use:
+`java/v0.29.0` is published on Maven Central; prefer the Maven Central coordinates above. If you intentionally use the built JAR, download `praxo-core-0.29.0.jar` from the [java/v0.29.0 GitHub Release](https://github.com/axisvela/praxo-core/releases/tag/java/v0.29.0) and verify its SHA-256 against `SHA256.json`. `files(...)` or `flatDir` is a local-JAR path, not Maven Central resolution and does not run transitive Maven dependencies:
 
 ```kotlin
 implementation(files("libs/praxo-core-0.29.0.jar"))
 ```
 
-Or use a flat repository:
+If using `flatDir`, also exclude that group from Maven Central resolution so the cached Maven module cannot silently shadow `libs`, and pin the module name:
 
 ```kotlin
 repositories {
     flatDir { dirs("libs") }
+    mavenCentral { content { excludeGroup("com.axisvela") } }
 }
 dependencies {
     implementation("com.axisvela:praxo-core:0.29.0")
 }
 ```
-
-Verify the JAR against `SHA256.json`. Maven Central `0.29.0` remains the published registry version.
 
 ## Examples
 
